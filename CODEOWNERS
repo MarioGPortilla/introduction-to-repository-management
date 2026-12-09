@@ -1,0 +1,7 @@
+# Core functionality - changes here should be rare!
+/src/app.py                   @MarioGPortilla
+/src/backend/database.py      @MarioGPortilla
+/src/backend/routers/auth.py  @MarioGPortilla
+
+# The frontend will need refactored soon to be more object oriented.
+/src/static/   @MarioGPortilla
